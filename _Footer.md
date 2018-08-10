@@ -1,0 +1,1 @@
+https://lex.infosysapps.com/toc/lex_5501638797018560000?ref=%252Fsearch%253Fq%253Dagile%252520scrum%252520in%252520practice
